@@ -1,6 +1,4 @@
-// src/App.tsx
-
-import React, {
+import{
   useEffect,
   useState,
 } from "react";
@@ -26,6 +24,7 @@ function App() {
   const [loading, setLoading] =
     useState(false);
 
+
   // Fetch activities
   const fetchActivities = async () => {
 
@@ -48,6 +47,7 @@ function App() {
     }
   };
 
+
   // Fetch summary
   const fetchSummary = async () => {
 
@@ -64,7 +64,8 @@ function App() {
     }
   };
 
-  // Delete activity
+  
+  // Delete
   const deleteActivity = async (
     id: number
   ) => {

@@ -1,7 +1,3 @@
-// src/components/ActivityList.tsx
-
-import React from "react";
-
 function ActivityList({
   activities,
   deleteActivity,
