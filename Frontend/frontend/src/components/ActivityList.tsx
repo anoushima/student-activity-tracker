@@ -14,7 +14,7 @@ function ActivityList({
         Activities
       </h2>
 
-      <table className="mx-auto w-[90%] border-2 border-gray-400">
+      <table className="w-full border-2 border-gray-400">
 
         <thead className="bg-gray-200">
 
